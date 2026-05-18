@@ -91,6 +91,10 @@ struct ContentView: View {
             Section{
                 Text(checkAmount,format: .currency(code: Locale.current.currency?.identifier ?? "INR"))
             }
+            .onAppear {
+                print("View loaded")
+                print("Initial amount: \(checkAmount)")
+            }
         }
     }
 }
